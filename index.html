@@ -1070,6 +1070,16 @@ agent.plan().code().ship();</span><span class="code-cursor"></span></pre>
         points:["Security grounding that now shapes my agent work: <b>least-privilege, identity-aware access</b> by default."]
       }],
       projects:[
+        {tag:"AI-native documents · Autonomous agentic pipeline", name:"DesignOS",
+         points:["<b>Closed-loop LangGraph pipeline</b> (Plan → Render → Visual Critic → Refine): 2-stage multimodal JSON → HTML/Tailwind generation, capability-aware routing with fallback across <b>Gemini, Groq and local Ollama</b>, and a Playwright DOM critic that self-heals slide overflow.",
+                 "<b>Security-aware full-stack delivery</b> (FastAPI + Next.js): magic-byte file validation, HTML sanitization, Playwright SSRF blocking, and an isolated <b>sandbox=\"allow-scripts\" live preview</b> with one-click HTML export."],
+         stack:["Python","FastAPI","LangGraph","Playwright","Gemini / Groq / Ollama","Next.js","TypeScript","Tailwind CSS"],
+         link:"https://github.com/bs-bhadauria/DesignOS", linkLabel:"View on GitHub"},
+        {tag:"Local AI coding agent · Self-healing & verification", name:"own-codex",
+         points:["<b>Framework-free dual-mode agent</b> (Plan → Research → Memory Recall → Generate → Self-Heal) on Ollama streaming + embeddings, with DuckDuckGo/BeautifulSoup doc scraping and cosine-similarity episodic memory — Quick Script and multi-file Full Project modes.",
+                 "<b>Guardrails &amp; evals:</b> AST security scanner, sandboxed execution, import-to-PyPI auto-installer, file-type validators and a Pytest/npm verifier — backed by <b>72 tests</b> and a 15-task Pass@1/Pass@5 harness."],
+         stack:["Python","Ollama","qwen2.5-coder:14b","nomic-embed-text","DuckDuckGo Search","BeautifulSoup","AST","Pytest"],
+         link:"https://github.com/bs-bhadauria/Own-Codex", linkLabel:"View on GitHub"},
         {tag:"Agentic AI · Infrastructure", name:"Kubernetes Investigation Agent",
          body:"A <b>Gemini-powered agent</b> (Google ADK) that troubleshoots clusters in natural language — pod monitoring, log retrieval, event inspection, deployment history. Identity-aware access via <b>SPIFFE/SPIRE</b>, an <b>MCP gateway</b> and least-privilege Kubernetes RBAC, with persistent agent memory across sessions.",
          stack:["Python","Gemini","Google ADK","MCP","GKE","SPIFFE/SPIRE"],
